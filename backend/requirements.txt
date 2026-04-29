@@ -1,0 +1,56 @@
+# ===== Core =====
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+pydantic==2.7.1
+pydantic-settings==2.3.0
+
+# ===== Base de données =====
+sqlalchemy==2.0.30
+alembic==1.13.1
+aiosqlite==0.20.0
+
+# ===== Audio Processing =====
+librosa==0.10.2
+soundfile==0.12.1
+scipy==1.13.0
+numpy==1.26.4
+audioread==3.0.1
+pydub==0.25.1
+noisereduce==3.0.2
+
+# ===== Machine Learning =====
+torch==2.3.0
+torchaudio==2.3.0
+torchvision==0.18.0
+scikit-learn==1.5.0
+tensorboard==2.17.0
+
+# ===== Génération TTS (deepfake) =====
+TTS==0.22.0              # Coqui TTS
+transformers==4.41.2     # HuggingFace (SpeechT5)
+datasets==2.19.2
+accelerate==0.30.0
+
+# ===== Feature Extraction =====
+python_speech_features==0.6
+webrtcvad==2.0.10
+pesq==0.0.4
+
+# ===== Visualisation & Analyse =====
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+
+# ===== Utilitaires =====
+python-dotenv==1.0.1
+httpx==0.27.0
+aiofiles==23.2.1
+tqdm==4.66.4
+requests==2.32.2
+loguru==0.7.2
+
+# ===== Tests =====
+pytest==8.2.1
+pytest-asyncio==0.23.7
+httpx==0.27.0

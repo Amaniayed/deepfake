@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Train Detector (venv)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/scripts/train_detector.py",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "python": "${workspaceFolder}/backend/venv/Scripts/python.exe"
+    }
+  ]
+}
